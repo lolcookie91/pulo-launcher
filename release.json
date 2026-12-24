@@ -1,14 +1,14 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "platform": "win32",
   "arch": "x64",
-  "publishedAt": "2026-12-24T16:39:27.627Z",
+  "publishedAt": "2026-12-24T16:55:16.258Z",
   "notes": [
-    "В разделе «Профиль и вход» появился вход в аккаунт PULO. Регистрация пока ограничена: письма подтверждения доступны только команде проекта.",
-    "В блоке «Скоро будет» отключены действия мышью и клавиатурой. Пакет нельзя добавить в корзину или установить из избранного."
+    "При первом запуске можно войти в PULO, создать аккаунт или продолжить без входа.",
+    "Кнопка Discord появится и в профиле. Авторизация доступна после включения Discord в Supabase. Регистрация по почте пока ограничена командой проекта."
   ],
-  "url": "https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.5/PULO-Setup-0.1.5-x64.exe",
-  "size": 87928824,
-  "sha256": "31fb496df4982043b1d6cedc0345f2f08b6d18c0cb19abb4e1eeb714a1c7f7f3",
-  "signature": "i9lux5nPtTIAL145iJob+jqLN9FVZIN9+T+0HfQ4nVr+l/oB82rHrEGPcdkhOwb9pMwNivLq9Is4EgCI2sAqpLIlqdV9/HoRjBtQvEcK19b+pWFUKhXpUXoiioOiDbOlqa/bd4G9I18hFysbds3kzNBV5nmV2HfMgbt2iK4/8vS68Rtn+32wS9tdsjyXWxSE111GEujsN2LBo/JgDeG62hI8nFLV/BueNfPAQ5OW/xHOAaT6N1khd7r5LNw0LbcV+4T13NABI0II8RVW0CrLGmyufQS18Yxt3KV9bEBu1NPXUC478hE/lCyQ+z+hy5ePrHwQtlkGCvhS1/oRIf5KammQkOX7/K3v+XTqZtnx0zA8+EcYrV7Xn+pA/IB5W63taANCviZwgJnwKEuBUklq1I7MXBLY0pTWCsAU6Tv6/aeRhlasrc/oyRVEjLaTWBQoCevuKo+d5FiA+01Af6FQpA/DqH2iNxkN9F1UqpU5yp9/wFjcop1YNYQtnBr5ssoa"
+  "url": "https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.6/PULO-Setup-0.1.6-x64.exe",
+  "size": 87931344,
+  "sha256": "6de55ecd68ce6a1ae625759aa9b6ae9dfafee900c97f15cacde26e09fd646537",
+  "signature": "K28L8phl1v7Q6qLQbdS/fTttsMIEZUsPQWXNZQusf7n6a8oNzFPSJrX1MfRPJ17fjjTCYcr4tEg2QM5xJQX17NknnSK8S1lWssfuHGL8fcazK97h84l/314wVoWnEg3Vjl8wq5Og1/7hQNyKYAmmqcBgVhuIXywpcj6fmrbuYWJysgBQwMWH0CZX+/rtUvqsiKRHDf7c8r7gjzl+VRR3/dQTgaNFc6spwUrs0qSk75eOwYgY6SKX4GXuUar+Lus7pTQb9mme2hhMSvBSQZnezdb3gMM2lBPsJknp3+1Qq6vIIGN5l2hMicJ5kF7maNCLxFQFpGMM2a1/mJAL0T5M+NCFniG5j/3tFqwRjcfSfMUWveH//W4mvJ0DPJXUChFeO+tTlv/Cwgtpt9KCSY3y/tjxigCQEFVRyBignrbfdN78P5g9RD6Z5r6Q+IWYtNKSaacYrKTETc224IYzkcuety0Q/Jf2QxAP2GjfQs61/S4wHyqhxcQJNDQjARk4jagi"
 }
