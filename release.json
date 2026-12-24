@@ -1,0 +1,12 @@
+{
+  "version": "0.1.1",
+  "platform": "win32",
+  "arch": "x64",
+  "publishedAt": "2026-12-24T13:57:14.291Z",
+  "notes": [
+    "PULO Launcher 0.1.1 для Windows x64"
+  ],
+  "url": "https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.1/PULO-Setup-0.1.1-x64.exe",
+  "size": 87068670,
+  "sha256": "1fb43e9dfc684218177e68a941e51188cf2bdb6aef789ece5b0c8192d2f9dbc5"
+}
