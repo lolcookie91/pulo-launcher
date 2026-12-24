@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101011">
+  <title>Возможности PULO Launcher — GTA V Legacy, моды и Trace RP</title>
+  <meta name="description" content="Посмотри, как устроен PULO Launcher: запуск GTA V Legacy, управление сюжетными модами, каталог материалов и переход в Trace RP.">
+  <meta name="keywords" content="PULO Launcher, моды GTA V Legacy, сюжетный режим GTA 5, Trace RP">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://lolcookie91.github.io/pulo-launcher/launcher.html">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="PULO Launcher">
+  <meta property="og:title" content="Возможности PULO Launcher — GTA V Legacy, моды и Trace RP">
+  <meta property="og:description" content="Посмотри, как устроен PULO Launcher: запуск GTA V Legacy, управление сюжетными модами, каталог материалов и переход в Trace RP.">
+  <meta property="og:url" content="https://lolcookie91.github.io/pulo-launcher/launcher.html">
+  <meta property="og:image" content="https://lolcookie91.github.io/pulo-launcher/assets/home.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Возможности PULO Launcher — GTA V Legacy, моды и Trace RP">
+  <meta name="twitter:description" content="Посмотри, как устроен PULO Launcher: запуск GTA V Legacy, управление сюжетными модами, каталог материалов и переход в Trace RP.">
+  <meta name="twitter:image" content="https://lolcookie91.github.io/pulo-launcher/assets/home.webp">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://lolcookie91.github.io/pulo-launcher/launcher.html","inLanguage":"ru","name":"Возможности PULO Launcher — GTA V Legacy, моды и Trace RP","description":"Посмотри, как устроен PULO Launcher: запуск GTA V Legacy, управление сюжетными модами, каталог материалов и переход в Trace RP.","image":"https://lolcookie91.github.io/pulo-launcher/assets/home.webp","about":{"@type":"SoftwareApplication","@id":"https://lolcookie91.github.io/pulo-launcher/#launcher","name":"PULO Launcher","applicationCategory":"GameApplication","operatingSystem":"Windows 10 / 11 x64","softwareVersion":"0.1.6","downloadUrl":"https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.6/PULO-Setup-0.1.6-x64.exe","image":"https://lolcookie91.github.io/pulo-launcher/assets/home.webp","url":"https://lolcookie91.github.io/pulo-launcher/"}}</script>
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+  <link rel="icon" href="assets/pulo-logo.svg">
+  <link rel="preload" href="fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="download-icon" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 3.8 10 2.6V11H1zm10.5-1.4L23 1v10H11.5zM1 12.5h9V21L1 19.7zm10.5 0H23V23l-11.5-1.8z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M14 3h7v7m0-7-7 7M10 21H3v-7m0 7 7-7"/></symbol>
+    <symbol id="refresh" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1 6M20 4v6h-6"/></symbol>
+  </svg>
+  <a class="skip" href="#content">К содержанию</a>
+  <header class="wrap">
+    <a class="brand" href="index.html" aria-label="PULO — главная"><img src="assets/pulo-logo.svg" width="44" height="44" alt="">PULO</a>
+    <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></svg></button>
+    <nav id="nav" aria-label="Разделы сайта">
+      <a href="index.html">Главная</a>
+      <a aria-current="page" href="launcher.html">О лаунчере</a>
+      <a href="download.html">Скачать</a>
+      <a href="stats.html">Статистика</a>
+      <a href="help.html">Помощь</a>
+    </nav>
+    <a class="outline quick" href="https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.6/PULO-Setup-0.1.6-x64.exe" download aria-label="Скачать PULO v0.1.6 для Windows">v0.1.6 <svg aria-hidden="true"><use href="#download-icon"/></svg></a>
+  </header>
+
+  <main data-page="launcher">
+    <section id="content" class="wrap page" aria-labelledby="launcher-title" tabindex="-1">
+      <div class="eyebrow">О лаунчере</div>
+      <h1 id="launcher-title">Внутри PULO</h1>
+      <p class="lead">Выбирай режим GTA V Legacy, запускай сервер Trace RP и собирай материалы в избранном.</p>
+      <div class="tabs" role="tablist" aria-label="Экраны лаунчера" hidden>
+        <button id="tab-home" role="tab" aria-selected="true" aria-controls="panel-home">Запуск игры</button>
+        <button id="tab-servers" role="tab" aria-selected="false" aria-controls="panel-servers" tabindex="-1">Trace RP</button>
+        <button id="tab-catalog" role="tab" aria-selected="false" aria-controls="panel-catalog" tabindex="-1">Каталог</button>
+      </div>
+      <div class="screen" id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+        <div>
+          <h2>Сюжетный режим</h2>
+          <p>Выбери «Запустить сюжетку». PULO перенесёт поддерживаемые моды в папку игры на время сессии и вернёт их в хранилище после выхода.</p>
+          <a class="text-link" href="download.html">Скачать PULO <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <a class="preview" href="assets/home.webp" aria-label="Увеличить скриншот главного экрана"><img src="assets/home.webp" width="1440" height="900" alt="Главный экран PULO с кнопкой запуска сюжетного режима"><svg aria-hidden="true"><use href="#expand"/></svg></a>
+      </div>
+      <div class="screen" id="panel-servers" role="tabpanel" aria-labelledby="tab-servers">
+        <div>
+          <h2>Сервер Trace RP</h2>
+          <p>Открой раздел серверов и выбери SERVER 1. PULO проверит, убраны ли знакомые ему моды, и запросит запуск через установленный Trace Launcher.</p>
+          <a class="text-link" href="help.html#trace">Что нужно для входа <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <a class="preview" href="assets/servers.webp" aria-label="Увеличить скриншот серверов"><img src="assets/servers.webp" width="1440" height="900" loading="lazy" alt="Выбор сервера Trace RP в PULO"><svg aria-hidden="true"><use href="#expand"/></svg></a>
+      </div>
+      <div class="screen" id="panel-catalog" role="tabpanel" aria-labelledby="tab-catalog">
+        <div>
+          <h2>Каталог материалов</h2>
+          <p>Просматривай подборки и сохраняй понравившиеся материалы в избранном. Установка паков из каталога пока работает в деморежиме.</p>
+          <a class="text-link" href="download.html">Скачать PULO <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <a class="preview" href="assets/catalog.webp" aria-label="Увеличить скриншот каталога"><img src="assets/catalog.webp" width="1440" height="900" loading="lazy" alt="Каталог материалов PULO"><svg aria-hidden="true"><use href="#expand"/></svg></a>
+      </div>
+      <dialog aria-label="Скриншот лаунчера"><form method="dialog"><button aria-label="Закрыть скриншот">×</button></form><img src="assets/home.webp" alt=""></dialog>
+    </section>
+  </main>
+
+  
+
+  
+
+  
+
+  
+  <footer class="wrap">
+    <a class="brand" href="index.html"><img src="assets/pulo-logo.svg" width="38" height="38" alt="">PULO</a>
+    <p>Независимый лаунчер. Не связан с Rockstar Games и Trace Project.</p>
+    <a class="text-link" href="#top">Наверх <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>

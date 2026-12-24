@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lolcookie91.github.io/pulo-launcher/sitemap.xml
