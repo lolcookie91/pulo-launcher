@@ -1,14 +1,13 @@
 {
-  "version": "0.1.3",
+  "version": "0.1.4",
   "platform": "win32",
   "arch": "x64",
-  "publishedAt": "2026-12-24T14:43:07.904Z",
+  "publishedAt": "2026-12-24T15:42:39.950Z",
   "notes": [
-    "Добавлены анимации кнопок запуска сюжетного режима и последнего сервера.",
-    "На карточке Creator Mega Pack в каталоге теперь указано «СКОРО БУДЕТ»."
+    "На странице Creator Mega Pack надпись «СКОРО БУДЕТ — ЖДИ» теперь по центру блока с галереей и информацией о пакете."
   ],
-  "url": "https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.3/PULO-Setup-0.1.3-x64.exe",
-  "size": 87047616,
-  "sha256": "93a4836e6a8d78398059b7a99a6eff2c344f8dbfab39237c780fbe5ecff5302e",
-  "signature": "DPFJQRTKZg0ONZdXHc5Csez51em12xQrme0cciTujQciXlxiJLWuNqaj9RxZkXfkHX98pk7MWjB5wYCRDys4NkmCYStcQcXpNVquCMbDLJZgBgR/FgqsuvIKwZmltS71mOplJteDmUek7ix1wNIvA41+cbHMq3fw8+EL8dXQwtqKjAtftisgofU6yNix3dUA6DKiHEL9QUKNkG2NAN706j+9gk8Y0XAfqAj2Y1Tcf+ebPqcbLTThtRRAls7zP0aE0k2dphzEIbMBqFq4yrG2MIJVd4ToM6gkDrigxt+TT6gCdxcYQAmxrnku2jFPKeQnIirnAGSFEqFq9aRuBAFNXyoTxBneoCIuKdIe/O3fXgi2Veg5w0tkm7kaBVN53i3/yrtpOw30UTKYWFdE9avqFeC9XwaqQP7dAQc/olfoTkT7y3Jhsi7bthl8QtBsP0eKb+tccvqAWTBidU641LvDjdKcPjWoIOvCZb4ygokGek0G9JdyRHxEXviWo3raywS8"
+  "url": "https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.4/PULO-Setup-0.1.4-x64.exe",
+  "size": 87047808,
+  "sha256": "93b54a1f8ff3fd2ea88f34b8ddeb51334d8b51912499b8386a5324d57aef76b1",
+  "signature": "dgY38rwdfWvMlfSowSYtfe/xEYgxdV55FpIZNY9gsnCI9LUVgI6+R4dz+rO84wsHn0q16//04Bzr0F4V3sJmgnNIZxhX13pbV2W7Ft8Q+vq7yHPoskPd5ZjlUOJnBfs6x5GiFUOnoUVnKAb4zVAL1wvG1S4X6VxWSlRcWubD7pQnqyO8+Ezi6Ij0fBL0peseIaCy+q5Bt21cUtDXM953+YA3UbJd6SVHfOLUEVBG7NVXq14ZqeGgJcWFM/ybWxDePUW9lkZXh9H1JIFyHEgGj+xT40ECvhowW/Ri8Zu+8umEzpTPWQ8cOULdbwNsjB/vV97W7YLBHBKAd57sQ14yF7SEFPl4lKXl2tu6WSSqyswDrAqKLQDf3kpCog2JvyqmX475dcR1KXjhldbMG2hLuPut/yX37L1zMghRWs3MtGezanKHICIupm2vUcVplJwXZWECCuqN+S7rcSoG9nFZIelP8nZcC7/eq7R9x6Bb7o8UWtjMHPAcvYXSyl66AEz+"
 }
