@@ -1,13 +1,14 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "platform": "win32",
   "arch": "x64",
-  "publishedAt": "2026-12-24T15:42:39.950Z",
+  "publishedAt": "2026-12-24T16:39:27.627Z",
   "notes": [
-    "На странице Creator Mega Pack надпись «СКОРО БУДЕТ — ЖДИ» теперь по центру блока с галереей и информацией о пакете."
+    "В разделе «Профиль и вход» появился вход в аккаунт PULO. Регистрация пока ограничена: письма подтверждения доступны только команде проекта.",
+    "В блоке «Скоро будет» отключены действия мышью и клавиатурой. Пакет нельзя добавить в корзину или установить из избранного."
   ],
-  "url": "https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.4/PULO-Setup-0.1.4-x64.exe",
-  "size": 87047808,
-  "sha256": "93b54a1f8ff3fd2ea88f34b8ddeb51334d8b51912499b8386a5324d57aef76b1",
-  "signature": "dgY38rwdfWvMlfSowSYtfe/xEYgxdV55FpIZNY9gsnCI9LUVgI6+R4dz+rO84wsHn0q16//04Bzr0F4V3sJmgnNIZxhX13pbV2W7Ft8Q+vq7yHPoskPd5ZjlUOJnBfs6x5GiFUOnoUVnKAb4zVAL1wvG1S4X6VxWSlRcWubD7pQnqyO8+Ezi6Ij0fBL0peseIaCy+q5Bt21cUtDXM953+YA3UbJd6SVHfOLUEVBG7NVXq14ZqeGgJcWFM/ybWxDePUW9lkZXh9H1JIFyHEgGj+xT40ECvhowW/Ri8Zu+8umEzpTPWQ8cOULdbwNsjB/vV97W7YLBHBKAd57sQ14yF7SEFPl4lKXl2tu6WSSqyswDrAqKLQDf3kpCog2JvyqmX475dcR1KXjhldbMG2hLuPut/yX37L1zMghRWs3MtGezanKHICIupm2vUcVplJwXZWECCuqN+S7rcSoG9nFZIelP8nZcC7/eq7R9x6Bb7o8UWtjMHPAcvYXSyl66AEz+"
+  "url": "https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.5/PULO-Setup-0.1.5-x64.exe",
+  "size": 87928824,
+  "sha256": "31fb496df4982043b1d6cedc0345f2f08b6d18c0cb19abb4e1eeb714a1c7f7f3",
+  "signature": "i9lux5nPtTIAL145iJob+jqLN9FVZIN9+T+0HfQ4nVr+l/oB82rHrEGPcdkhOwb9pMwNivLq9Is4EgCI2sAqpLIlqdV9/HoRjBtQvEcK19b+pWFUKhXpUXoiioOiDbOlqa/bd4G9I18hFysbds3kzNBV5nmV2HfMgbt2iK4/8vS68Rtn+32wS9tdsjyXWxSE111GEujsN2LBo/JgDeG62hI8nFLV/BueNfPAQ5OW/xHOAaT6N1khd7r5LNw0LbcV+4T13NABI0II8RVW0CrLGmyufQS18Yxt3KV9bEBu1NPXUC478hE/lCyQ+z+hy5ePrHwQtlkGCvhS1/oRIf5KammQkOX7/K3v+XTqZtnx0zA8+EcYrV7Xn+pA/IB5W63taANCviZwgJnwKEuBUklq1I7MXBLY0pTWCsAU6Tv6/aeRhlasrc/oyRVEjLaTWBQoCevuKo+d5FiA+01Af6FQpA/DqH2iNxkN9F1UqpU5yp9/wFjcop1YNYQtnBr5ssoa"
 }
