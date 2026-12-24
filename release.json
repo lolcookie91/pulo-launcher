@@ -1,12 +1,14 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "platform": "win32",
   "arch": "x64",
-  "publishedAt": "2026-12-24T13:57:14.291Z",
+  "publishedAt": "2026-12-24T14:26:35.102Z",
   "notes": [
-    "PULO Launcher 0.1.1 для Windows x64"
+    "Проверка подписи обновлений и целостности лаунчера.",
+    "Поддержка защищённой выдачи архивов по коду доступа."
   ],
-  "url": "https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.1/PULO-Setup-0.1.1-x64.exe",
-  "size": 87068670,
-  "sha256": "1fb43e9dfc684218177e68a941e51188cf2bdb6aef789ece5b0c8192d2f9dbc5"
+  "url": "https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.2/PULO-Setup-0.1.2-x64.exe",
+  "size": 87047496,
+  "sha256": "4085c762187082d3b811c91a855372d858bce7a93e2dfd3b023f1d69558ddc21",
+  "signature": "L3SKsthc2VLzyAjzM4KvEb/Vh11Gai+kh28iiprl5CY5F8SQJ3dsutuzBu3YZmp8NccBWWPvPzE7r6OlESG6NjJgbOqL81ozLOZfssqWiRmzs3dmP1miWt7Q1Pcf9IOIch6Dk3z1yd/zsQxQB3n/nnJjkSqOyuRDHSanaastp5baQkbTKGLj964UWkBKuuBOm5LHDcDvBfXLSyiCmX3wVnkgQbMPzv/YJrT2b8I2dmgaQjtYYlJEgVscNq4UqGuCxSbBvmNov3V+SPBYwxZomBiww+fKpQWqdT/f2hBxDYF9WyBUEHVMZlH415kTIdwm/vdf4U5GFjAzUy5YgdYrsbtQxnfvdTheD/GIxvigWimkNGEzCRUaBzPrXCewDifI0SnR0WYuDDASXePSx2rQ35weVfuWMJQTOf/6AxoF5tQtqge4Us3quxGyM6oRW6hulXJcRoP91doAXMRr1GG8OCh5fPHg7FQPVCKPHZCMGBpWW4MRHO4boprYhjbM9ToQ"
 }
