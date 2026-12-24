@@ -1,14 +1,17 @@
 {
-  "version": "0.1.6",
+  "version": "0.1.8",
   "platform": "win32",
   "arch": "x64",
-  "publishedAt": "2026-12-24T16:55:16.258Z",
+  "publishedAt": "2026-12-24T19:18:26.726Z",
   "notes": [
-    "При первом запуске можно войти в PULO, создать аккаунт или продолжить без входа.",
-    "Кнопка Discord появится и в профиле. Авторизация доступна после включения Discord в Supabase. Регистрация по почте пока ограничена командой проекта."
+    "Нажми на аватар или обложку профиля, чтобы выбрать фото. Примеряй баннеры и цвета рамки перед сохранением.",
+    "На главной появилась персональная кнопка профиля. Оформление сохраняется на этом компьютере.",
+    "После авторизации через Discord в браузере открывается страница PULO с подсказкой для возврата в лаунчер.",
+    "Заставка переходит сразу к экрану входа или главному меню. Гостевой режим убран: для доступа нужен аккаунт PULO.",
+    "Регистрация по почте пока ограничена командой проекта."
   ],
-  "url": "https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.6/PULO-Setup-0.1.6-x64.exe",
-  "size": 87931344,
-  "sha256": "6de55ecd68ce6a1ae625759aa9b6ae9dfafee900c97f15cacde26e09fd646537",
-  "signature": "K28L8phl1v7Q6qLQbdS/fTttsMIEZUsPQWXNZQusf7n6a8oNzFPSJrX1MfRPJ17fjjTCYcr4tEg2QM5xJQX17NknnSK8S1lWssfuHGL8fcazK97h84l/314wVoWnEg3Vjl8wq5Og1/7hQNyKYAmmqcBgVhuIXywpcj6fmrbuYWJysgBQwMWH0CZX+/rtUvqsiKRHDf7c8r7gjzl+VRR3/dQTgaNFc6spwUrs0qSk75eOwYgY6SKX4GXuUar+Lus7pTQb9mme2hhMSvBSQZnezdb3gMM2lBPsJknp3+1Qq6vIIGN5l2hMicJ5kF7maNCLxFQFpGMM2a1/mJAL0T5M+NCFniG5j/3tFqwRjcfSfMUWveH//W4mvJ0DPJXUChFeO+tTlv/Cwgtpt9KCSY3y/tjxigCQEFVRyBignrbfdN78P5g9RD6Z5r6Q+IWYtNKSaacYrKTETc224IYzkcuety0Q/Jf2QxAP2GjfQs61/S4wHyqhxcQJNDQjARk4jagi"
+  "url": "https://github.com/lolcookie91/pulo-launcher/releases/download/v0.1.8/PULO-Setup-0.1.8-x64.exe",
+  "size": 88322880,
+  "sha256": "943b0129fb0fc3e90a09238af2c5c1562fc29ece53b194fc77a53920b03c6227",
+  "signature": "JStJMs1//z8VKJUklk+Mx+9PUu26z5AcSPYB9NeF/w1rGEvA1jXnBZYejA81NsmZC74+E/QwK82SRxTFzENqJxT9TedV4OamE47Zli+pescxq+BHXnxMrSuY+8IrwEd7lCHR5lv8KkIVOKH2v9g2QpkoBLzBqgxbcIgZs7tQk63YlKywd3MvswO1QbCMwGoIpLllEh1jlKm94HyEDcYj4tInFLewvB3O+i+I2ylctYdeBYjEnOeSPqXTA8nkF6XpwFzDngaevrckJM/WSPhcNQAyPf9akaVMgVWab8a9kf3TiN8laDESFt98k6bYQWqjNk2TbRWxRThfszG7W/xsFmkY/6J7v8X/qCVy0B+tx4jdX3PAQ40zOtSPrZ89IkaiPyLvf5DDfG1ydzRZS/L+FtQe0KO+EawoGPvnSm2YQS6xLvJeY8eztbrUT+MnI7vzp3YqKtu0MO9gsfg2HsR3ZmU5WvYNBKb/1La7AHskNPQ60jAARldhtQVJCart7pnX"
 }
